@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - HabitStacker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+    }
+    h1, h2 {
+      color: #2c3e50;
+    }
+    h1 {
+      border-bottom: 2px solid #eee;
+      padding-bottom: 10px;
+    }
+    section {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy – HabitStacker</h1>
+  <p><strong>Version:</strong> 1.0<br>
+     <strong>Date:</strong> August 12, 2025</p>
+
+  <section>
+    <h2>1. General</h2>
+    <p>This app is published by <strong>Dreamerz Do</strong>, registered with the Dutch Chamber of Commerce under number 
+       <span id="kvk"></span>. The app is distributed via the Google Play Store.</p>
+  </section>
+
+  <section>
+    <h2>2. Internet Connection</h2>
+    <p>The app does <strong>not</strong> connect to the internet. No data is transmitted to any external servers, other than the standard technical information processed by the Google Play Store during installation and updates.</p>
+  </section>
+
+  <section>
+    <h2>3. Data Storage</h2>
+    <p>All data entered or generated in the app is stored <strong>only locally on the user’s device</strong>. We have <strong>no access</strong> to this data and do not receive or process it in any way.</p>
+  </section>
+
+  <section>
+    <h2>4. No Tracking or Analytics</h2>
+    <p>The app contains <strong>no</strong> tracking software or analytics tools, other than the standard statistics provided by the Google Play Console.</p>
+  </section>
+
+  <section>
+    <h2>5. User Responsibility</h2>
+    <p>The user is solely responsible for:</p>
+    <ul>
+      <li>The use of the app;</li>
+      <li>The storage, security, and sharing of any data saved in the app.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Contact</h2>
+    <p>For questions regarding this privacy policy, please contact:<br>
+       <strong>Dreamerz Do</strong><br>
+       Email: <a id="emailLink" href="#">[email protected]</a><br>
+       Chamber of Commerce (KvK): <span id="kvk2"></span>
+    </p>
+  </section>
+
+  <script>
+    const kvkNum = ['7','4','6','9','4','2','8','6'];
+    const emailParts = ['dreamers.','info.','contact.','gmail','.','com'];
+
+    document.getElementById('kvk').textContent = kvkNum.join('');
+    document.getElementById('kvk2').textContent = kvkNum.join('');
+
+    const emailAddress = emailParts[0] + emailParts[1] + emailParts[2] + '@' + emailParts[3] + emailParts[4];
+    const emailLink = document.getElementById('emailLink');
+    emailLink.textContent = emailAddress;
+    emailLink.href = 'mailto:' + emailAddress;
+  </script>
+
+</body>
+</html>
